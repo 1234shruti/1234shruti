@@ -97,13 +97,6 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 ---
 
-## 📈 GitHub Contribution Activity
-
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=1234shruti&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true)
-
----
-
 
 ## 🔗 Connect With Me
 
