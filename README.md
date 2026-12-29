@@ -93,10 +93,15 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 ---
 
-## 🏆 GitHub Trophies
+
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=1234shruti&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
+  <img
+    src="https://streak-stats.demolab.com?user=1234shruti&theme=tokyonight&hide_border=true"
+    alt="GitHub Total Contributions, Current Streak and Longest Streak"
+    width="80%"
+  />
 </p>
 
 ---
