@@ -107,14 +107,6 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=1234shruti&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
-</p>
-
----
-
 ## 💻 Open Source Contributions
 
 I actively contribute to open-source projects through documentation improvements, bug fixes, and collaboration with developers.
@@ -125,7 +117,7 @@ I actively contribute to open-source projects through documentation improvements
   </a>
 </p>
 
-🔗 Connect With Me
+🔗 **Connect with me**
 
 <p align="center">
   <a href="https://github.com/1234shruti">
