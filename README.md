@@ -60,27 +60,25 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 ---
 
-## 💻 Coding Profiles
+💻 Coding Profiles
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/u/Shruti_Jumbad/](https://leetcode.com/u/Shruti_Jumbad/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.codechef.com/users/shruti_jumbad](https://www.codechef.com/users/shruti_jumbad)">
-&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.hackerrank.com/profile/jumbadshruti97](https://www.hackerrank.com/profile/jumbadshruti97)">
-&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" alt="HackerRank" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://leetcode.com/u/Shruti_Jumbad/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.codechef.com/users/shruti_jumbad">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/jumbadshruti97">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+  </a>
+</p>
 
----
+🛠️ Languages & Tools
 
-## 🛠️ Languages & Tools
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,postman,vite,aws&perline=7](https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,postman,vite,aws\&perline=7)" alt="Languages and Tools" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,postman,vite,aws&perline=7" alt="Languages and Tools" />
+</p>
 
 ---
 
@@ -127,20 +125,19 @@ I actively contribute to open-source projects through documentation improvements
   </a>
 </p>
 
-## 🔗 Connect With Me
+🔗 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/1234shruti](https://github.com/1234shruti)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/shrutijumbad11/](https://www.linkedin.com/in/shrutijumbad11/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:jumbadshruti97\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
-
+<p align="center">
+  <a href="https://github.com/1234shruti">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/shrutijumbad11/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jumbadshruti97@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
