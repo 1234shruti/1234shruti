@@ -60,7 +60,7 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 ---
 
-💻 Coding Profiles
+## 💻 Coding Profiles
 
 <p align="center">
   <a href="https://leetcode.com/u/Shruti_Jumbad/">
@@ -74,7 +74,9 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
   </a>
 </p>
 
-🛠️ Languages & Tools
+ ---
+
+## 🛠️ Languages & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,postman,vite,aws&perline=7" alt="Languages and Tools" />
@@ -117,7 +119,9 @@ I actively contribute to open-source projects through documentation improvements
   </a>
 </p>
 
-🔗 **Connect with me**
+--- 
+
+## 🔗 Connect with me
 
 <p align="center">
   <a href="https://github.com/1234shruti">
