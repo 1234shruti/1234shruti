@@ -91,10 +91,10 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=1234shruti&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
+  <img src="https://github-profile-trophy.vercel.app/?username=1234shruti&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -138,6 +138,5 @@ I actively contribute to open-source projects through documentation improvements
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
----
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
