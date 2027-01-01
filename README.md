@@ -90,14 +90,44 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
  ---
 
+
 ## 🛠️ Languages & Tools
 
+### 💻 Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,postman,vite,aws&perline=7" alt="Languages and Tools" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js&perline=7" alt="Programming Languages" />
 </p>
 
----
+**Also:** SQL
 
+### 🎨 Frontend Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react&perline=7" alt="Frontend Technologies" />
+</p>
+
+### ⚙️ Backend Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express&perline=7" alt="Backend Technologies" />
+</p>
+
+**Also:** REST APIs • JWT Authentication • Hibernate • Microservices
+
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,supabase&perline=7" alt="Databases" />
+</p>
+
+**Also:** Oracle
+
+### 🔧 Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,maven,vscode,idea,linux,windows&perline=7" alt="Tools and Platforms" />
+</p>
+
+**Also:** Power BI • Railway • Android
+
+ ---
+ 
 ## 📊 GitHub Statistics
 
 <p align="center">
