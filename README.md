@@ -34,7 +34,26 @@ Full-stack placement and job management platform connecting students, recruiters
 
 ---
 
+
 ## 📂 Other Projects
+
+### 🫁 [LungAI](https://github.com/1234shruti/lung_Ai)
+
+AI-powered lung health analysis project exploring artificial intelligence and healthcare applications.
+
+**Tech:** Python • Machine Learning • AI • React.js • JavaScript
+
+### 📧 [MailTrace AI](https://github.com/1234shruti/mailtrace-ai)
+
+AI-powered email analysis project designed to explore intelligent email processing and automation.
+
+**Tech:** JavaScript • React.js • Node.js • AI • REST APIs
+
+### 🩺 [Diabetic Retinopathy Screening](https://github.com/1234shruti/Diabetic-Retinopathy-Screening)
+
+Android application project focused on diabetic retinopathy screening and eye-health assessment.
+
+**Tech:** Kotlin • Android Studio • Gradle
 
 ### 🤝 [SevaLink](https://github.com/1234shruti/SevaLink)
 
@@ -42,11 +61,6 @@ AI-powered volunteer coordination platform for managing volunteers, tasks, and s
 
 **Tech:** React.js • JavaScript • Gemini AI • AWS S3 • Map/Geolocation API
 
-### 🖐️ [AirTouch](https://github.com/1234shruti/AirTouch)
-
-Touchless mouse control system using real-time hand gesture recognition.
-
-**Tech:** Python • OpenCV • MediaPipe • NumPy • PyAutoGUI
 
 ---
 
