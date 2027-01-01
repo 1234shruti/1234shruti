@@ -87,18 +87,20 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1234shruti&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=1234shruti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Top Languages"
+    width="60%"
+  />
 </p>
-
----
 
 
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=1234shruti&theme=tokyonight&hide_border=true&card_width=800"
-    alt="GitHub Contribution Statistics: Total Contributions, Current Streak and Longest Streak"
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=1234shruti&theme=tokyonight&hide_border=true"
+    alt="GitHub Total Contributions, Current Streak and Longest Streak"
     width="80%"
   />
 </p>
