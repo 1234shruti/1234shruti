@@ -17,10 +17,12 @@ I'm a Computer Engineering student focused on Java programming, Data Structures 
 
 ---
 
+
 ## 📬 Contact Me
 
-- 📧 Email: [jumbadshruti97@gmail.com](mailto\:jumbadshruti97@gmail.com)
-- 📄 Resume: [View My Resume](https://drive.google.com/file/d/13xpMLbaVr1-1_cstTEecbw8h6PJZaBRC/view)
+- 📧 Email: [jumbadshruti97@gmail.com](mailto:jumbadshruti97@gmail.com)
+- 📄 Resume: [View My Latest Resume](https://drive.google.com/file/d/1lNfu7K5bj29nLVXu-FIjoUehMclhAUMA/view)
+
 
 ---
 
