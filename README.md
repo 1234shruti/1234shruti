@@ -97,8 +97,6 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
   <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,react,nodejs,express,mongodb,mysql,postgres,firebase,git,github,postman,vite,aws,linux,windows&perline=7" alt="Languages and Tools" />
 </p>
 
-**Also:** SQL • Oracle • REST APIs • JWT • Hibernate • Microservices • Power BI • Railway • Android • Supabase
-
  ---
  
 ## 📊 GitHub Statistics
