@@ -97,8 +97,8 @@ I practice Data Structures & Algorithms using Java to strengthen my problem-solv
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=1234shruti&theme=tokyonight&hide_border=true"
-    alt="GitHub Total Contributions, Current Streak and Longest Streak"
+    src="https://streak-stats.demolab.com?user=1234shruti&theme=tokyonight&hide_border=true&card_width=800"
+    alt="GitHub Contribution Statistics: Total Contributions, Current Streak and Longest Streak"
     width="80%"
   />
 </p>
